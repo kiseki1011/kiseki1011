@@ -2,14 +2,6 @@
 
 I'm Seungki Kim.
 
-I'm currently building [Tissue](https://github.com/kiseki1011/TISSUE), a self-hosted issue tracking and collaboration software with a TUI client.
-
-I'm intertested in:
-- Backend systems
-- Terminal applications
-- Writing readable documentations
-- Free and Open Source Software
-
 Tech Stacks:
 
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
